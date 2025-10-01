@@ -1,0 +1,195 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F2F2F2;
+  color: #003366;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+  background-color: #00BFFF;
+}
+
+header h1 {
+  font-size: 3rem;
+  animation: fadeInDown 1s ease-out;
+}
+
+header p {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+header .btn-warning {
+  background-color: #FFA500;
+  border: none;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+header .btn-warning:hover {
+  background-color: #FF8C00;
+}
+
+.navbar {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link {
+  color: white !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #FFA500 !important;
+}
+
+#servicios h2 {
+  color: #003366;
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-title {
+  color: #00BFFF;
+  font-weight: bold;
+}
+
+#galeria img {
+  border-radius: 8px;
+  transition: opacity 0.3s ease;
+}
+
+#galeria img:hover {
+  opacity: 0.8;
+}
+
+form label {
+  font-weight: bold;
+  color: #003366;
+}
+
+form input,
+form select,
+form textarea {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: #40E0D0;
+  border: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #00BFFF;
+  color: white;
+}
+
+table {
+  background-color: white;
+}
+
+thead th {
+  background-color: #003366;
+  color: white;
+}
+
+tbody td {
+  color: #003366;
+}
+
+#lista h2 {
+  color: #003366;
+}
+
+.list-group-item {
+  font-weight: bold;
+  background-color: #F9F9F9;
+  border: none;
+  padding: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.list-group-item:hover {
+  background-color: #E0F7FA;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  transition: text-decoration 0.3s ease;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  header p {
+    font-size: 1.2rem;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .list-group-item {
+    font-size: 0.95rem;
+  }
+}
+
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+
+#galeria img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
